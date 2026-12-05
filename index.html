@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shemappingans</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101526;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 15px;
+  text-align: center;
+  background: #19243b;
+  border-bottom: 3px solid #536caa;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #b9c7e8;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px 18px;
+}
+
+.intro {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.intro h2 {
+  font-size: 28px;
+}
+
+.comics {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: #202d48;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #455a82;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card p {
+  color: #c5cee0;
+  line-height: 1.5;
+}
+
+button {
+  background: #6889d4;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #87a5ed;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #8999ba;
+  font-size: 13px;
+}
+
+#google_translate_element {
+  text-align: center;
+  padding: 15px;
+}
+
+/* Ajustes do tradutor */
+.goog-te-gadget {
+  color: white !important;
+}
+
+.goog-te-gadget select {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SHEMAPPINGANS</h1>
+  <p>Stories, memories and shenanigans.</p>
+</header>
+
+<div id="google_translate_element"></div>
+
+<main>
+
+  <section class="intro">
+    <h2>Welcome to Shemappingans!</h2>
+    <p>Um universo de histórias criado por Nordic.</p>
+  </section>
+
+  <section class="comics">
+
+    <article class="card">
+      <h2>📖 Vida do Nordic</h2>
+      <p>
+        Uma autobiografia ilustrada.
+        Acompanhe acontecimentos, memórias,
+        amizades e momentos da vida de Nordic.
+      </p>
+      <button onclick="alert('Vida do Nordic: em breve!')">
+        Ler webcomic
+      </button>
+    </article>
+
+    <article class="card">
+      <h2>🎭 Shenanigans do Nordic</h2>
+      <p>
+        Uma versão fictícia cheia de aventuras,
+        personagens, humor e acontecimentos
+        completamente inesperados.
+      </p>
+      <button onclick="alert('Shenanigans do Nordic: em breve!')">
+        Ler webcomic
+      </button>
+    </article>
+
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Shemappingans · Created by Nordic
+</footer>
+
+<script>
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'pt',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
